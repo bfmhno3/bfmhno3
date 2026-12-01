@@ -16,20 +16,20 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 182mb of code in 6902 edited files across 1305 commits</small>
+                <small>estimation from 182mb of code in 6957 edited files across 1311 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="16.519342750663117" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="16.519342750663117" y="0" width="4.886943012663806" height="8" fill="#3D6117"/>
-                    <rect mask="url(#languages-bar)" x="21.40628576332692" y="0" width="3.589504908182635" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="24.995790671509557" y="0" width="3.186998518577038" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="28.182789190086595" y="0" width="2.2627913259525343" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="30.44558051603913" y="0" width="1.0211467672413674" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="31.4667272832805" y="0" width="0.7170997403903783" height="8" fill="#7e7eff"/>
-                    <rect mask="url(#languages-bar)" x="32.18382702367087" y="0" width="427.81617297632914" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="16.505098535723082" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="16.505098535723082" y="0" width="4.882729124271104" height="8" fill="#3D6117"/>
+                    <rect mask="url(#languages-bar)" x="21.387827659994187" y="0" width="3.5864097681269924" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="24.97423742812118" y="0" width="3.1842504496860795" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="28.15848787780726" y="0" width="2.2608652996172633" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="30.419353177424522" y="0" width="1.0210785318915716" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="31.440431709316098" y="0" width="0.7180501246782177" height="8" fill="#7e7eff"/>
+                    <rect mask="url(#languages-bar)" x="32.158481833994315" y="0" width="427.8415181660057" height="8" fill="#ededed"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -106,7 +106,7 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>9.82k lines</div>
+                                <div>9.83k lines</div>
                                 <div>365 kB</div>
                                 <div>0.22%</div>
                             </small>
@@ -120,7 +120,7 @@
                             </div>
                             <small>
                                 <div>11k lines</div>
-                                <div>256 kB</div>
+                                <div>257 kB</div>
                                 <div>0.16%</div>
                             </small>
                         </div>
@@ -132,9 +132,9 @@
                                 Other
                             </div>
                             <small>
-                                <div>919k lines</div>
+                                <div>923k lines</div>
                                 <div>153 MB</div>
-                                <div>93%</div>
+                                <div>93.01%</div>
                             </small>
                         </div>
                     </section>
