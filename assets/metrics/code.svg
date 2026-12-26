@@ -19,19 +19,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
-                            <span class="diff-handle">bfmhno3/alientek-imx6ull-mini-box</span>
-                        </div>
-                        <div class="field">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
-                            </svg>
-                            <span class="diff-handle">bfmhno3/minifly-fc</span>
-                        </div>
-                        <div class="field">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
-                            </svg>
-                            <span class="diff-handle">bfmhno3/Mast</span>
+                            <span class="diff-handle">bfmhno3/Obsidian</span>
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -39,41 +27,29 @@
                             </svg>
                             <span class="diff-handle">bfmhno3/bfmhno3.github.io</span>
                         </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
+                            </svg>
+                            <span class="diff-handle">bfmhno3/site</span>
+                        </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
+                            </svg>
+                            <span class="diff-handle">bfmhno3/patina</span>
+                        </div>
                     </section>
                     <section>
                         <div class="field">
                             <div class="diff-box added"></div>
                             <div class="diff-box added"></div>
                             <div class="diff-box added"></div>
-                            <div class="diff-box added"></div>
-                            <div class="diff-box deleted"></div>
-                            <div class="diff-stats">
-                                <span class="added"> +21.1m</span>
-                                <span class="deleted">  -132k</span>
-                            </div>
-                            <span> </span>
-                        </div>
-                        <div class="field">
-                            <div class="diff-box added"></div>
-                            <div class="diff-box added"></div>
-                            <div class="diff-box added"></div>
                             <div class="diff-box deleted"></div>
                             <div class="diff-box deleted"></div>
                             <div class="diff-stats">
-                                <span class="added"> +1.39m</span>
-                                <span class="deleted">  -775k</span>
-                            </div>
-                            <span> </span>
-                        </div>
-                        <div class="field">
-                            <div class="diff-box added"></div>
-                            <div class="diff-box added"></div>
-                            <div class="diff-box added"></div>
-                            <div class="diff-box deleted"></div>
-                            <div class="diff-box deleted"></div>
-                            <div class="diff-stats">
-                                <span class="added">  +496k</span>
-                                <span class="deleted">  -494k</span>
+                                <span class="added">  +880k</span>
+                                <span class="deleted">  -862k</span>
                             </div>
                             <span> </span>
                         </div>
@@ -86,6 +62,30 @@
                             <div class="diff-stats">
                                 <span class="added">  +725k</span>
                                 <span class="deleted"> -51.6k</span>
+                            </div>
+                            <span> </span>
+                        </div>
+                        <div class="field">
+                            <div class="diff-box added"></div>
+                            <div class="diff-box added"></div>
+                            <div class="diff-box added"></div>
+                            <div class="diff-box deleted"></div>
+                            <div class="diff-box deleted"></div>
+                            <div class="diff-stats">
+                                <span class="added"> +57.6k</span>
+                                <span class="deleted"> -37.5k</span>
+                            </div>
+                            <span> </span>
+                        </div>
+                        <div class="field">
+                            <div class="diff-box added"></div>
+                            <div class="diff-box added"></div>
+                            <div class="diff-box added"></div>
+                            <div class="diff-box added"></div>
+                            <div class="diff-box deleted"></div>
+                            <div class="diff-stats">
+                                <span class="added"> +50.4k</span>
+                                <span class="deleted"> -2.21k</span>
                             </div>
                             <span> </span>
                         </div>
@@ -127,45 +127,29 @@
                         </g>
                         <g transform="translate(39,0)" fill="none" font-size="10" font-family="sans-serif" text-anchor="end">
                             <path class="domain" stroke="currentColor" d="M-6,5.5H0.5V276.5H-6"/>
-                            <g class="tick" opacity="1" transform="translate(0,10.96923068950711)">
+                            <g class="tick" opacity="1" transform="translate(0,43.05096602686549)">
                                 <line stroke="currentColor" x2="-6"/>
-                                <text fill="currentColor" x="-9" dy="0.32em">20M</text>
+                                <text fill="currentColor" x="-9" dy="0.32em">400k</text>
                             </g>
-                            <g class="tick" opacity="1" transform="translate(0,43.476923017130325)">
+                            <g class="tick" opacity="1" transform="translate(0,92.02548301343275)">
                                 <line stroke="currentColor" x2="-6"/>
-                                <text fill="currentColor" x="-9" dy="0.32em">15M</text>
-                            </g>
-                            <g class="tick" opacity="1" transform="translate(0,75.98461534475354)">
-                                <line stroke="currentColor" x2="-6"/>
-                                <text fill="currentColor" x="-9" dy="0.32em">10M</text>
-                            </g>
-                            <g class="tick" opacity="1" transform="translate(0,108.4923076723768)">
-                                <line stroke="currentColor" x2="-6"/>
-                                <text fill="currentColor" x="-9" dy="0.32em">5.0M</text>
+                                <text fill="currentColor" x="-9" dy="0.32em">200k</text>
                             </g>
                             <g class="tick" opacity="1" transform="translate(0,141)">
                                 <line stroke="currentColor" x2="-6"/>
                                 <text fill="currentColor" x="-9" dy="0.32em">0.0</text>
                             </g>
-                            <g class="tick" opacity="1" transform="translate(0,173.5076923276232)">
+                            <g class="tick" opacity="1" transform="translate(0,189.97451698656727)">
                                 <line stroke="currentColor" x2="-6"/>
-                                <text fill="currentColor" x="-9" dy="0.32em">−5.0M</text>
+                                <text fill="currentColor" x="-9" dy="0.32em">−200k</text>
                             </g>
-                            <g class="tick" opacity="1" transform="translate(0,206.0153846552464)">
+                            <g class="tick" opacity="1" transform="translate(0,238.9490339731345)">
                                 <line stroke="currentColor" x2="-6"/>
-                                <text fill="currentColor" x="-9" dy="0.32em">−10M</text>
-                            </g>
-                            <g class="tick" opacity="1" transform="translate(0,238.5230769828697)">
-                                <line stroke="currentColor" x2="-6"/>
-                                <text fill="currentColor" x="-9" dy="0.32em">−15M</text>
-                            </g>
-                            <g class="tick" opacity="1" transform="translate(0,271.0307693104929)">
-                                <line stroke="currentColor" x2="-6"/>
-                                <text fill="currentColor" x="-9" dy="0.32em">−20M</text>
+                                <text fill="currentColor" x="-9" dy="0.32em">−400k</text>
                             </g>
                         </g>
-                        <path d="M39,140.5L43.02,140.5L55.08,140.5L95.28,140.5L151.56,140.5L155.58,140.5L163.62,140.5L175.68,140.5L179.7,140.5L183.72,140.5L187.74,140.5L191.76,140.5L199.8,140.5L207.84,140.5L223.92,140.5L240,140.5L256.08,140.5L260.1,140.5L264.12,140.5L268.14,140.5L272.16,140.5L276.18,140.5L284.22,140.5L288.24,140.5L292.26,140.5L300.3,140.5L304.32,140.5L308.34,140.5L312.36,140.5L316.38,140.5L320.4,140.5L324.42,140.5L328.44,140.5L332.46,140.5L336.48,140.5L344.52,140.5L348.54,140.5L352.56,140.5L356.58,140.5L364.62,140.5L372.66,140.5L376.68,140.5L380.7,140.5L384.72,140.5L392.76,140.5L396.78,140.5L400.8,140.5L404.82,140.5L408.84,140.5L412.86,140.5L416.88,140.5L424.92,140.5L428.94,140.5L432.96,140.5L436.98,140.5L441,140.5L441,140.49L436.98,140.167L432.96,140.486L428.94,140.13L424.92,140.172L416.88,140.408L412.86,140.27L408.84,140.377L404.82,140.125L400.8,136.852L396.78,140.366L392.76,140.485L384.72,140.49L380.7,140.482L376.68,140.47L372.66,140.224L364.62,140.476L356.58,140.466L352.56,138.445L348.54,139.465L344.52,140.451L336.48,140.472L332.46,140.192L328.44,140.442L324.42,140.469L320.4,140.488L316.38,140.489L312.36,140.497L308.34,140.428L304.32,140.399L300.3,131.654L292.26,140.477L288.24,5L284.22,140.483L276.18,140.481L272.16,140.485L268.14,140.499L264.12,140.498L260.1,139.646L256.08,140.493L240,140.498L223.92,140.5L207.84,140.499L199.8,140.497L191.76,140.5L187.74,140.49L183.72,140.495L179.7,140.49L175.68,140.482L163.62,140.491L155.58,140.492L151.56,140.498L95.28,139.729L55.08,140.5L43.02,140.49L39,140.5Z" fill="rgb(63, 185, 80)"/>
-                        <path d="M39,140.5L43.02,140.5L55.08,140.5L95.28,140.5L151.56,140.5L155.58,140.5L163.62,140.5L175.68,140.5L179.7,140.5L183.72,140.5L187.74,140.5L191.76,140.5L199.8,140.5L207.84,140.5L223.92,140.5L240,140.5L256.08,140.5L260.1,140.5L264.12,140.5L268.14,140.5L272.16,140.5L276.18,140.5L284.22,140.5L288.24,140.5L292.26,140.5L300.3,140.5L304.32,140.5L308.34,140.5L312.36,140.5L316.38,140.5L320.4,140.5L324.42,140.5L328.44,140.5L332.46,140.5L336.48,140.5L344.52,140.5L348.54,140.5L352.56,140.5L356.58,140.5L364.62,140.5L372.66,140.5L376.68,140.5L380.7,140.5L384.72,140.5L392.76,140.5L396.78,140.5L400.8,140.5L404.82,140.5L408.84,140.5L412.86,140.5L416.88,140.5L424.92,140.5L428.94,140.5L432.96,140.5L436.98,140.5L441,140.5L441,140.504L436.98,140.521L432.96,140.504L428.94,140.745L424.92,140.514L416.88,140.52L412.86,140.501L408.84,140.503L404.82,140.501L400.8,140.744L396.78,140.505L392.76,140.502L384.72,140.5L380.7,140.501L376.68,140.503L372.66,140.575L364.62,140.503L356.58,140.508L352.56,141.387L348.54,140.508L344.52,140.512L336.48,140.5L332.46,140.5L328.44,140.502L324.42,140.502L320.4,140.501L316.38,140.508L312.36,140.502L308.34,140.54L304.32,143.799L300.3,142.213L292.26,140.509L288.24,140.502L284.22,140.5L276.18,140.501L272.16,140.502L268.14,140.5L264.12,140.5L260.1,140.5L256.08,140.5L240,140.5L223.92,140.5L207.84,140.501L199.8,140.5L191.76,140.5L187.74,140.501L183.72,140.501L179.7,140.5L175.68,140.502L163.62,140.501L155.58,140.5L151.56,140.5L95.28,140.504L55.08,140.5L43.02,140.5L39,140.5Z" fill="rgb(218, 54, 51)"/>
+                        <path d="M39,140.5L151.56,140.5L155.58,140.5L159.6,140.5L175.68,140.5L179.7,140.5L183.72,140.5L272.16,140.5L276.18,140.5L300.3,140.5L304.32,140.5L312.36,140.5L316.38,140.5L320.4,140.5L324.42,140.5L332.46,140.5L336.48,140.5L340.5,140.5L344.52,140.5L372.66,140.5L376.68,140.5L380.7,140.5L384.72,140.5L392.76,140.5L396.78,140.5L400.8,140.5L404.82,140.5L408.84,140.5L412.86,140.5L416.88,140.5L420.9,140.5L424.92,140.5L428.94,140.5L432.96,140.5L436.98,140.5L441,140.5L441,135.998L436.98,127.966L432.96,139.956L428.94,126.581L424.92,128.155L420.9,140.227L416.88,136.659L412.86,127.62L408.84,132.209L404.82,119.428L400.8,5L396.78,138.615L392.76,139.927L384.72,140.11L380.7,139.764L376.68,139.36L372.66,130.122L344.52,140.03L340.5,139.661L336.48,135.615L332.46,135.696L324.42,140.112L320.4,138.518L316.38,140.433L312.36,140.38L304.32,140.106L300.3,140.499L276.18,140.441L272.16,140.009L183.72,140.199L179.7,140.423L175.68,139.762L159.6,131.297L155.58,140.414L151.56,128.404L39,139.311Z" fill="rgb(63, 185, 80)"/>
+                        <path d="M39,140.5L151.56,140.5L155.58,140.5L159.6,140.5L175.68,140.5L179.7,140.5L183.72,140.5L272.16,140.5L276.18,140.5L300.3,140.5L304.32,140.5L312.36,140.5L316.38,140.5L320.4,140.5L324.42,140.5L332.46,140.5L336.48,140.5L340.5,140.5L344.52,140.5L372.66,140.5L376.68,140.5L380.7,140.5L384.72,140.5L392.76,140.5L396.78,140.5L400.8,140.5L404.82,140.5L408.84,140.5L412.86,140.5L416.88,140.5L420.9,140.5L424.92,140.5L428.94,140.5L432.96,140.5L436.98,140.5L441,140.5L441,140.915L436.98,141.288L432.96,140.658L428.94,149.716L424.92,141.041L420.9,140.5L416.88,141.261L412.86,140.626L408.84,140.709L404.82,141.028L400.8,149.631L396.78,140.666L392.76,140.561L384.72,140.5L380.7,140.563L376.68,140.609L372.66,143.331L344.52,140.655L340.5,141.785L336.48,141.997L332.46,149.322L324.42,140.603L320.4,140.601L316.38,140.502L312.36,140.602L304.32,140.986L300.3,140.5L276.18,140.503L272.16,140.577L183.72,140.51L179.7,140.501L175.68,140.52L159.6,149.349L155.58,140.504L151.56,150.992L39,140.624Z" fill="rgb(218, 54, 51)"/>
                     </svg>
                 </div>
             </section>
