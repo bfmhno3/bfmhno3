@@ -1,4 +1,4 @@
-name: Metrics
+name: Profile
 
 on:
   schedule:
@@ -6,136 +6,107 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: metrics
+  group: profile
   cancel-in-progress: false
 
-permissions:
-  contents: write
+permissions: {}
 
 jobs:
-  metrics:
+  cards:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 15
+    permissions:
+      contents: write
     steps:
-      - name: Profile
-        uses: gh-metrics/metrics@0252603d89e89b96f0413c3cb6b0649b64387ba9
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          filename: assets/metrics/profile.svg
-          committer_message: "chore(metrics): update profile"
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: bfmhno3
-          template: classic
-          config_timezone: America/Los_Angeles
-          base: header
-          plugin_introduction: yes
-          plugin_achievements: yes
-          plugin_achievements_display: compact
-          plugin_achievements_threshold: C
-          plugin_achievements_limit: 0
+          persist-credentials: false
 
-      - name: Languages
-        uses: gh-metrics/metrics@0252603d89e89b96f0413c3cb6b0649b64387ba9
-        with:
-          filename: assets/metrics/languages.svg
-          committer_message: "chore(metrics): update languages"
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: bfmhno3
-          template: classic
-          config_timezone: America/Los_Angeles
-          base: ""
-          plugin_languages: yes
-          plugin_languages_indepth: yes
-          plugin_languages_sections: most-used
-          plugin_languages_categories: programming, markup
-          plugin_languages_details: bytes-size, percentage, lines
-          plugin_languages_ignored: html, css, qml
-          plugin_languages_limit: 8
-          plugin_languages_other: yes
-
-      - name: Code
-        uses: gh-metrics/metrics@0252603d89e89b96f0413c3cb6b0649b64387ba9
-        with:
-          filename: assets/metrics/code.svg
-          committer_message: "chore(metrics): update code"
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: bfmhno3
-          template: classic
-          config_timezone: America/Los_Angeles
-          base: ""
-          plugin_lines: yes
-          plugin_lines_sections: repositories, history
-          plugin_lines_repositories_limit: 4
-          plugin_lines_history_limit: 1
-
-      - name: Calendar
-        uses: gh-metrics/metrics@0252603d89e89b96f0413c3cb6b0649b64387ba9
-        with:
-          filename: assets/metrics/calendar.svg
-          committer_message: "chore(metrics): update calendar"
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: bfmhno3
-          template: classic
-          config_timezone: America/Los_Angeles
-          base: ""
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
-          plugin_calendar: yes
-          plugin_calendar_limit: 1
-
-      - name: Skyline
-        uses: gh-metrics/metrics@0252603d89e89b96f0413c3cb6b0649b64387ba9
-        with:
-          filename: assets/metrics/skyline.svg
-          committer_message: "chore(metrics): update skyline"
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: bfmhno3
-          template: classic
-          config_timezone: America/Los_Angeles
-          base: ""
-          plugin_skyline: yes
+      - name: 3D contributions
+        uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # v0.9.3
+        env:
+          # Default token on purpose: it cannot read private repositories.
+          GITHUB_TOKEN: ${{ github.token }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d.json
 
       - name: Activity
         uses: gh-metrics/metrics@0252603d89e89b96f0413c3cb6b0649b64387ba9
         with:
-          filename: assets/metrics/activity.svg
-          committer_message: "chore(metrics): update activity"
+          filename: activity.svg
+          output_action: none
+          plugins_errors_fatal: yes
           token: ${{ secrets.METRICS_TOKEN }}
           user: bfmhno3
           template: classic
           config_timezone: America/Los_Angeles
           base: ""
+          extras_css: "h2,h3{color:#2f81f7!important}.details{color:#818b98!important}.commit{display:none!important}"
           plugin_activity: yes
-          plugin_activity_limit: 8
+          # METRICS_TOKEN can read private repositories; never publish their names.
+          plugin_activity_visibility: public
+          plugin_activity_limit: 6
           plugin_activity_days: 14
           plugin_activity_filter: push, pr, issue, release, ref/create, review, comment
-          plugin_followup: yes
-          plugin_followup_sections: user
 
-      - name: Community
+      - name: Achievements and community
         uses: gh-metrics/metrics@0252603d89e89b96f0413c3cb6b0649b64387ba9
         with:
-          filename: assets/metrics/community.svg
-          committer_message: "chore(metrics): update community"
+          filename: achievements.svg
+          output_action: none
+          plugins_errors_fatal: yes
           token: ${{ secrets.METRICS_TOKEN }}
           user: bfmhno3
           template: classic
           config_timezone: America/Los_Angeles
+          config_order: achievements, people
           base: ""
+          extras_css: "h2,h3{color:#2f81f7!important}"
+          plugin_achievements: yes
+          plugin_achievements_display: compact
+          plugin_achievements_threshold: C
+          plugin_achievements_limit: 0
           plugin_people: yes
           plugin_people_types: followers, following
           plugin_people_limit: 24
           plugin_people_size: 28
 
-      - name: Blog
-        uses: gh-metrics/metrics@0252603d89e89b96f0413c3cb6b0649b64387ba9
+      # One orphan commit, force-pushed, so daily renders never pile up in history.
+      - name: Publish to the output branch
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          out="$RUNNER_TEMP/output"
+          mkdir "$out"
+          cp profile-3d-contrib/contributions-light.svg profile-3d-contrib/contributions-dark.svg \
+            /metrics_renders/activity.svg /metrics_renders/achievements.svg "$out"
+          cd "$out"
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -qm "chore(profile): update cards"
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
+
+  posts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Latest posts
+        uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # 1.9.8
         with:
-          filename: assets/metrics/blog.svg
-          committer_message: "chore(metrics): update blog"
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: bfmhno3
-          template: classic
-          config_timezone: America/Los_Angeles
-          base: ""
-          plugin_rss: yes
-          plugin_rss_source: https://bfmhno3.github.io/rss.xml
-          plugin_rss_limit: 5
+          feed_list: https://bfmhno3.github.io/rss.xml
+          max_post_count: 5
+          template: "- [$title]($url) <sub>$date</sub>$newline"
+          date_format: "UTC:yyyy-mm-dd"
+          tag_post_pre_newline: true
+          retry_count: 3
+          retry_wait_time: 5
+          commit_message: "docs: update latest posts"
+          dummy_commit_message: "chore: keep the scheduled workflow active"
+          committer_username: "github-actions[bot]"
+          committer_email: "41898282+github-actions[bot]@users.noreply.github.com"
