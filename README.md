@@ -2,7 +2,8 @@
 
 <p align="center">
   Embedded systems &amp; robotics tinkerer, currently based in Los Angeles.<br>
-  I build firmware, hardware and the tooling around them, and write down what I learn along the way.
+  I build firmware, hardware and the tooling around them, and write down what I learn along the way.<br>
+  Currently learning embedded Linux and Nix (I use Nix, btw).
 </p>
 
 <p align="center">
@@ -10,9 +11,23 @@
   <a href="mailto:bfmhno3@gmail.com"><img src="https://img.shields.io/badge/Email-bfmhno3@gmail.com-2da44e?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-- 🌱 Learning **Zephyr RTOS** and **embedded Linux**
-- 💬 Ask me about **STM32, FreeRTOS, KiCad, Zephyr and Linux**
-- ⚡ Fun fact: **I use Nix, btw**
+<p align="center">
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C">
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/Rust-B7410E?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Typst-239DAD?style=flat-square&logo=typst&logoColor=white" alt="Typst">
+  <br>
+  <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32">
+  <img src="https://img.shields.io/badge/Zephyr-7E57C2?style=flat-square" alt="Zephyr">
+  <img src="https://img.shields.io/badge/FreeRTOS-4B8B3B?style=flat-square" alt="FreeRTOS">
+  <img src="https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white" alt="KiCad">
+  <br>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Nix-5277C3?style=flat-square&logo=nixos&logoColor=white" alt="Nix">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white" alt="Qt">
+</p>
 
 <p align="center">
   <picture>
@@ -44,35 +59,6 @@
 <!-- BLOG-POST-LIST:END -->
 
 More on [bfmhno3.github.io](https://bfmhno3.github.io/).
-
-## Tech stack
-
-<table>
-<tr>
-<td><b>Languages</b></td>
-<td>
-
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-B7410E?style=flat-square&logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Typst](https://img.shields.io/badge/Typst-239DAD?style=flat-square&logo=typst&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td><b>Embedded</b></td>
-<td>
-
-![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white) ![Zephyr](https://img.shields.io/badge/Zephyr-7E57C2?style=flat-square) ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-4B8B3B?style=flat-square) ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td><b>Platform &amp; tools</b></td>
-<td>
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Nix](https://img.shields.io/badge/Nix-5277C3?style=flat-square&logo=nixos&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white)
-
-</td>
-</tr>
-</table>
 
 ## GitHub activity
 
