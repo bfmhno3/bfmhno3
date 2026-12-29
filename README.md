@@ -7,26 +7,14 @@
 </p>
 
 <p align="center">
-  <a href="https://bfmhno3.github.io/"><img src="https://img.shields.io/badge/Blog-bfmhno3.github.io-2da44e?style=flat-square&logo=astro&logoColor=white" alt="Blog"></a>
-  <a href="mailto:bfmhno3@gmail.com"><img src="https://img.shields.io/badge/Email-bfmhno3@gmail.com-2da44e?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://bfmhno3.github.io/">Blog</a> &nbsp;·&nbsp; <a href="mailto:bfmhno3@gmail.com">Email</a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C">
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/Rust-B7410E?style=flat-square&logo=rust&logoColor=white" alt="Rust">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Typst-239DAD?style=flat-square&logo=typst&logoColor=white" alt="Typst">
-  <br>
-  <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32">
-  <img src="https://img.shields.io/badge/Zephyr-7E57C2?style=flat-square" alt="Zephyr">
-  <img src="https://img.shields.io/badge/FreeRTOS-4B8B3B?style=flat-square" alt="FreeRTOS">
-  <img src="https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white" alt="KiCad">
-  <br>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Nix-5277C3?style=flat-square&logo=nixos&logoColor=white" alt="Nix">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white" alt="Qt">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-dark.svg">
+    <img src="assets/tech-stack-light.svg" alt="Tech stack: C, C++, Rust, Python, TypeScript, Bash, Typst, LaTeX, STM32, Arm, Raspberry Pi, ROS 2, CMake, KiCad, OpenCV, Qt, Linux, Nix, Docker, Git, GitHub Actions, Neovim, CLion, Astro">
+  </picture>
 </p>
 
 <p align="center">
