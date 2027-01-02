@@ -1,0 +1,251 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="410" class="">
+    <defs>
+        <style/>
+    </defs>
+    <style>@keyframes animation-gauge{0%{stroke-dasharray:0 329}}@keyframes animation-rainbow{0%,to{color:#7f00ff;fill:#7f00ff}14%{color:#a933ff;fill:#a933ff}29%{color:#007fff;fill:#007fff}43%{color:#00ff7f;fill:#00ff7f}57%{color:#ff0;fill:#ff0}71%{color:#ff7f00;fill:#ff7f00}86%{color:red;fill:red}}svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#777}h2,h3{margin:8px 0 2px;padding:0;color:#0366d6;font-weight:400}h2 svg,h3 svg{fill:currentColor}h2{font-size:16px}h3,svg{font-size:14px}section&gt;.field{margin-left:5px;margin-right:5px}.field{display:flex;align-items:center;margin-bottom:2px;white-space:nowrap}.field svg{margin:0 8px;fill:#959da5;flex-shrink:0}.row{display:flex;flex-wrap:wrap}.row section{flex:1 1 0}#metrics-end,.fill-width{width:100%}.activity{margin-bottom:12px}.activity .field{width:100%;overflow:hidden;text-overflow:ellipsis;max-width:450px;white-space:nowrap;margin-bottom:0}.activity .field .content{flex-grow:1;text-overflow:ellipsis;overflow:hidden}.activity .commit .sha,.activity .issue,.activity .repo{display:inline;color:#58a6ff}.activity .code,span.code{background-color:#7777771f;padding:1px 5px;font-size:80%;border-radius:6px;color:#777;font-family:SFMono-Regular,Consolas,Liberation Mono,Menlo,monospace;margin:0 4px -3px}.activity .details{padding-left:38px;display:flex;flex-direction:column;font-size:13px;color:#666}.activity .commit{display:flex;align-items:center}.activity .commit .sha,code{font-family:SFMono-Regular,Consolas,Liberation Mono,Menlo,monospace}.activity .commit .sha{margin-right:4px}.activity .commit .message{overflow:hidden;text-overflow:ellipsis;width:360px;white-space:nowrap}.activity .details&gt;.comment{overflow:hidden;text-overflow:ellipsis;display:block;width:420px;margin-top:6px;border-left:3px solid #777777b2;padding-left:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}code{background-color:#7777771f;display:inline-block;border-radius:6px;color:#777;padding:1px 5px;font-size:80%}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}</style>
+    <style>h2,h3{color:#2f81f7!important}.details{color:#818b98!important}.commit{display:none!important}</style>
+    <foreignObject x="0" y="0" width="100%" height="100%">
+        <div xmlns="http://www.w3.org/1999/xhtml" xmlns:xlink="http://www.w3.org/1999/xlink" class="items-wrapper">
+            <section>
+                <h2 class="field">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                        <path fill-rule="evenodd" d="M0 8a8 8 0 1116 0v5.25a.75.75 0 01-1.5 0V8a6.5 6.5 0 10-13 0v5.25a.75.75 0 01-1.5 0V8zm5.5 4.25a.75.75 0 01.75-.75h3.5a.75.75 0 010 1.5h-3.5a.75.75 0 01-.75-.75zM3 6.75C3 5.784 3.784 5 4.75 5h6.5c.966 0 1.75.784 1.75 1.75v1.5A1.75 1.75 0 0111.25 10h-6.5A1.75 1.75 0 013 8.25v-1.5zm1.47-.53a.75.75 0 011.06 0l.97.97.97-.97a.75.75 0 011.06 0l.97.97.97-.97a.75.75 0 111.06 1.06l-1.5 1.5a.75.75 0 01-1.06 0L8 7.81l-.97.97a.75.75 0 01-1.06 0l-1.5-1.5a.75.75 0 010-1.06z"/>
+                    </svg>
+                    Recent activity
+                </h2>
+                <div class="row">
+                    <section>
+                        <div class="row fill-width">
+                            <section class="activity">
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
+                                    </svg>
+                                    <div class="content">
+                                        Opened
+                                        <span class="issue">#13 chore(pkgs): update cc-switch to 4.0.67</span>
+                                    </div>
+                                </div>
+                                <div class="details">
+                                    <div> in <span class="repo">bfmhno3/nix-config</span></div>
+                                    <div>1 file changed <span class="code">++2 --2</span></div>
+                                </div>
+                            </section>
+                        </div>
+                        <div class="row fill-width">
+                            <section class="activity">
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
+                                    </svg>
+                                    <div class="content">
+                                        Opened
+                                        <span class="issue">#70 feat(nix): support NixOS and Home Manager</span>
+                                    </div>
+                                </div>
+                                <div class="details">
+                                    <div> in <span class="repo">zzzgydi/verge</span></div>
+                                    <div>34 files changed <span class="code">++1261 --58</span></div>
+                                </div>
+                            </section>
+                        </div>
+                        <div class="row fill-width">
+                            <section class="activity">
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path fill-rule="evenodd" d="M2.75 2.5a.25.25 0 00-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 01.75.75v2.19l2.72-2.72a.75.75 0 01.53-.22h4.5a.25.25 0 00.25-.25v-7.5a.25.25 0 00-.25-.25H2.75zM1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0113.25 12H9.06l-2.573 2.573A1.457 1.457 0 014 13.543V12H2.75A1.75 1.75 0 011 10.25v-7.5z"/>
+                                    </svg>
+                                    <div class="content">
+                                        Commented on
+                                        <span class="issue">#28 [Feature] 规则交互该换代了：参考 Bowel 路由组，做纯 UI、按服务可见的分流</span>
+                                    </div>
+                                </div>
+                                <div class="details">
+                                    <div>opened by AK-103U in <span class="repo">zzzgydi/verge</span></div>
+                                    <div class="comment">
+                                        我觉得这个功能的核心其实就是对流量进行分流，单纯从实现分流的角度来说，使用覆写脚本就可以很轻松地做到，甚至可以完全不依赖上游订阅提供的规则和策略组，只使用订阅提供的节点。可以参考一下我自己写的项目：bfmhno3/clash-script-adapter。
+目前我的脚本提供了
+                                        <code>lite</code>
+                                        、
+                                        <code>default</code>
+                                        、
+                                        <code>full</code>
+                                        和
+                                        <code>ai</code>
+                                        四种 preset，分别针对不同的使用场景，自动生成对应的策略组和分流规则。
+下面是
+                                        <code>full</code>
+                                        preset 在 Clash Verge Rev 中的实际使用效果：
+
+可以看到，实际上已经能够做到按服务分类，用户只需要在对应的策略组里面选择自己想要的出口节点或地区即可，不需要关心底层的分流规则，也不需要关心上游订阅提供了什么样的配置。
+当然，把这些能力抽象成可视化的 UI，让用户不需要接触覆写脚本就能实现这些功能，我是非常赞同的。
+                                        <b>关于分流的一些实际问题</b>
+                                        不过在自己写脚本和实际使用的过程中，我发现分流远比最开始想象的复杂，尤其是 AI 服务的分流。
+通常我们会使用
+                                        <code>GEOSITE</code>
+                                        、
+                                        <code>GEOIP</code>
+                                        或者第三方
+                                        <code>RULE-SET</code>
+                                        来匹配不同厂商的流量，但这里存在几个问题：
+
+规则集的更新可能滞后。 你不知道 AI 厂商什么时候会新增用于风控、身份验证或者 IP 检测的域名，也不能保证规则集的维护者能够及时跟进。
+不同服务之间的规则存在交集。 例如 Gemini 和 Google Services，某个域名可能同时被多个规则集收录，最终走哪个出口取决于规则的优先级。
+同一个服务并不只依赖自己的域名。 登录、鉴权、静态资源、遥测、风控以及第三方服务等请求，都可能命中不同的分流规则，导致同一个会话出现多个不同的出口 IP，甚至部分请求因直连而暴露真实 IP。
+自动测速和故障转移也可能导致出口变化。 即使所有请求都正确命中了 AI 策略组，也不能保证整个会话期间使用的是同一个出口。
+
+而且 AI 厂商检测用户真实网络环境的手段挺多的，仅靠维护一份 AI 域名列表，很难保证所有相关请求都被正确分流。
+举个简单的例子，假设有这样的分流配置：
+
+
+
+分流规则
+出口
+
+
+
+Gemini
+美国节点
+
+
+Google Services
+香港节点
+
+
+Cloudflare
+日本节点
+
+
+其他流量（MATCH）
+自动选择
+
+
+看起来每条规则都没有问题，但实际使用 Gemini 时，相关请求却可能分别从多个国家或地区出去。即使把 Gemini 的规则优先级提到最高，也解决不了规则集没有覆盖到的域名。
+分流规则越精细，并不意味着实际使用效果就越好，有时候反而会引入更多不可控的因素。
+                                        <b>为什么我单独做了一个 <code>ai</code> preset</b>
+                                        这也是为什么我的脚本除了上面截图中的
+                                        <code>full</code>
+                                        preset 之外，还专门做了一个
+                                        <code>ai</code>
+                                        preset。
+它的设计思路和普通分流恰好相反，尽可能减少对海外服务的细分：
+
+国内流量默认直连。
+海外 AI 服务和未匹配的兜底流量统一走
+                                        <code>Fixed Exit</code>
+                                        。
+除少数必要的例外外，不再针对不同海外厂商单独分配出口。
+不生成地区策略组。
+只允许手动选择出口节点，不使用自动测速、负载均衡和自动故障转移。
+
+这样做的好处是，即使 AI 厂商新增了一个我们完全不知道的域名，只要它没有命中其他特殊规则，最终也会通过
+                                        <code>MATCH</code>
+                                        走到和 AI 服务相同的出口。
+宁愿牺牲一部分访问延迟和便利性，也尽可能保证整个会话期间的出口一致性。当然，固定节点并不代表公网 IP 一定不变，这还取决于节点提供商本身的网络架构。
+                                        <b>对路由组设计的一点建议</b>
+                                        所以如果 Verge 后续要实现这种路由组的交互方式，我觉得除了按服务进行分组之外，还可以考虑提供不同的分流预设（Preset），例如：
+
+
+
+预设
+设计目标
+
+
+
+精简模式
+基础的国内外分流，减少资源占用
+
+
+日常模式
+按常用服务分流，兼顾延迟和地区解锁
+
+
+精细分流模式
+提供更多服务分类、地区选择和自定义能力
+
+
+固定出口模式
+尽量减少海外服务分流，优先保证出口一致性，适合 AI 等对网络环境敏感的服务
+
+
+另外，楼主提到的规则冲突检测和分流探测，我觉得非常有必要。如果能进一步展示一个域名同时存在于哪些规则集、最终命中了哪条规则，以及为什么其他规则没有生效，排查问题会方便很多。
+个人认为，真正有价值的地方不只是让用户更方便地添加分流规则，而是让用户不需要理解底层规则的复杂性，也能根据自己的使用场景选择合适的分流策略。
+毕竟对于绝大多数普通用户来说，他们可能根本不关心什么是
+                                        <code>GEOSITE</code>
+                                        、
+                                        <code>GEOIP</code>
+                                        、
+                                        <code>RULE-SET</code>
+                                        ，甚至不关心规则是怎么实现的。他们只关心自己的服务能不能正常使用，以及流量是不是从自己预期的节点出去。
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                        <div class="row fill-width">
+                            <section class="activity">
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path d="M8 9.5a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/>
+                                        <path fill-rule="evenodd" d="M8 0a8 8 0 100 16A8 8 0 008 0zM1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0z"/>
+                                    </svg>
+                                    <div class="content">
+                                        Opened
+                                        <span class="issue">#46 [Feature Request] [Linux] 增加对 NixOS 的支持</span>
+                                    </div>
+                                </div>
+                                <div class="details">
+                                    <div>opened  in <span class="repo">zzzgydi/verge</span></div>
+                                </div>
+                            </section>
+                        </div>
+                        <div class="row fill-width">
+                            <section class="activity">
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
+                                    </svg>
+                                    <div class="content">
+                                        Pushed  commits in
+                                        <span class="repo">bfmhno3/alientek-imx6ull-mini-box</span>
+                                    </div>
+                                </div>
+                                <div class="details">
+                                    <div>on branch <span class="code">main</span></div>
+                                    <div class="commit">
+                                        <div class="sha">#eb32923</div>
+                                        <div class="message"></div>
+                                    </div>
+                                    <div class="commit">
+                                        <div class="sha">#a3657a7</div>
+                                        <div class="message"></div>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                        <div class="row fill-width">
+                            <section class="activity">
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
+                                    </svg>
+                                    <div class="content">
+                                        Pushed  commits in
+                                        <span class="repo">bfmhno3/alientek-imx6ull-mini-box</span>
+                                    </div>
+                                </div>
+                                <div class="details">
+                                    <div>on branch <span class="code">main</span></div>
+                                    <div class="commit">
+                                        <div class="sha">#00339b5</div>
+                                        <div class="message"></div>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                    </section>
+                </div>
+            </section>
+        </div>
+        <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
+    </foreignObject>
+</svg>
